@@ -1,5 +1,7 @@
 The configuration is located in `~/.promptress.toml` and is in [TOML](https://github.com/toml-lang/toml). Every field in this configuration is optional.
 
+This guide is accurate to the latest released version of promptress. Changes made in the master branch but not yet released can be found in [Migrating to a newer version](https://github.com/j-tai/promptress/wiki/Migrating-to-a-newer-version).
+
 ## Sample Configuration
 
 ```toml
