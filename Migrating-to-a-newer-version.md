@@ -1,4 +1,4 @@
-## 0.1 to master
+## 0.1 to 0.2
 
 The Git options have been moved into a subtable `[work_dir.git]`. The configuration values should be moved as follows:
 
