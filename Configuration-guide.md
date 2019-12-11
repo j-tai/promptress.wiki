@@ -15,10 +15,12 @@ path_trun_bg = 124
 dir_bg = 124
 base_bg = 160
 base_sty = { color = 16, bold = true }
-git = true
-git_bg = 248
-git_sty = { italic = true }
-git_prefix = ""
+
+[work_dir.git]
+enable = true
+bg = 248
+sty = { italic = true }
+prefix = ""
 
 [work_dir.aliases]
 "/home/jtai" = "~"
@@ -79,12 +81,25 @@ Path component style options:
 * `base_bg` (8-bit color, default 15): background color of the path base component (i.e., the innermost directory component)
 * `base_sty` (style, default 0): style of the path base component
 
-Git options:
+### Table `work_dir.git`
 
-* `git` (boolean, default false): whether to enable the Git branch display
-* `git_bg` (8-bit color, default 7): background color of Git branch
-* `git_sty` (style, default 0): style of Git branch
-* `git_prefix` (string, default "Git:"): prefix to display before Git branch
+This section handles the Git branch and status display.
+
+* `enable` (boolean, default false): whether to enable the Git status display
+* `bg` (8-bit color, default 7): background color of Git status
+* `sty` (style, default 0): style of Git branch
+* `prefix` (string, default "Git:"): prefix to display before Git branch
+* `separator` (string, default "|"): separator between branch and status (not displayed if status string is empty)
+* `ahead` (string, default "↑"): Indicator displayed if current branch is ahead of upstream
+* `ahead_sty` (style, default 19): Style of 'ahead' indicator
+* `behind` (string, default "↓"): Indicator displayed if current branch is behind upstream
+* `behind_sty` (style, default 19): Style of 'behind' indicator
+* `conflict` (string, default "!"): Indicator displayed if there are file conflicts
+* `conflict_sty` (style, default 0): Style of 'conflict' indicator
+* `index` (string, default "•"): Indicator displayed if there are staged changes
+* `index_sty` (style, default 28): Style of 'index' indicator
+* `wt` (string, default "+"): Indicator displayed if there are unstaged changes
+* `wt_sty` (style, default 88): Style of 'wt' indicator
 
 ### Table `work_dir.aliases`
 
