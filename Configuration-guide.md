@@ -21,6 +21,7 @@ enable = true
 bg = 248
 sty = { italic = true }
 prefix = ""
+status = true
 
 [work_dir.aliases]
 "/home/jtai" = "~"
@@ -85,21 +86,22 @@ Path component style options:
 
 This section handles the Git branch and status display.
 
-* `enable` (boolean, default false): whether to enable the Git status display
+* `enable` (boolean, default false): whether to enable the Git branch display
 * `bg` (8-bit color, default 7): background color of Git status
 * `sty` (style, default 0): style of Git branch
 * `prefix` (string, default "Git:"): prefix to display before Git branch
 * `separator` (string, default "|"): separator between branch and status (not displayed if status string is empty)
-* `ahead` (string, default "↑"): Indicator displayed if current branch is ahead of upstream
-* `ahead_sty` (style, default 19): Style of 'ahead' indicator
-* `behind` (string, default "↓"): Indicator displayed if current branch is behind upstream
-* `behind_sty` (style, default 19): Style of 'behind' indicator
-* `conflict` (string, default "!"): Indicator displayed if there are file conflicts
-* `conflict_sty` (style, default 0): Style of 'conflict' indicator
-* `index` (string, default "•"): Indicator displayed if there are staged changes
-* `index_sty` (style, default 28): Style of 'index' indicator
-* `wt` (string, default "+"): Indicator displayed if there are unstaged changes
-* `wt_sty` (style, default 88): Style of 'wt' indicator
+* `status` (boolean, default false): whether to enable the Git status display (requires `enable` to be true)
+* `ahead` (string, default "↑"): indicator displayed if current branch is ahead of upstream
+* `ahead_sty` (style, default 19): style of 'ahead' indicator
+* `behind` (string, default "↓"): indicator displayed if current branch is behind upstream
+* `behind_sty` (style, default 19): style of 'behind' indicator
+* `conflict` (string, default "!"): indicator displayed if there are file conflicts
+* `conflict_sty` (style, default 0): style of 'conflict' indicator
+* `index` (string, default "•"): indicator displayed if there are staged changes
+* `index_sty` (style, default 28): style of 'index' indicator
+* `wt` (string, default "+"): indicator displayed if there are unstaged changes
+* `wt_sty` (style, default 88): style of 'wt' indicator
 
 ### Table `work_dir.aliases`
 
