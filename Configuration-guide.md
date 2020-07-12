@@ -102,6 +102,8 @@ This section handles the Git branch and status display.
 * `index_sty` (style, default 28): style of 'index' indicator
 * `wt` (string, default "+"): indicator displayed if there are unstaged changes
 * `wt_sty` (style, default 88): style of 'wt' indicator
+* `untracked` (string, default "-"): indicator displayed if there are untracked files
+* `untracked_sty` (style, default 88): style of 'untracked' indicator
 
 ### Table `work_dir.aliases`
 
